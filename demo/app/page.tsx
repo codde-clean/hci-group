@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import Hero from "@/components/Hero";
+import Appointment from "@/components/Appointment";
 export default function Home() {
   return (
     <div className=" bg-zinc-50 font-sans dark:bg-black">
@@ -8,6 +9,7 @@ export default function Home() {
         {/* Hero Section : codde-clean */}
         <Hero />
       </main>
+      <Appointment />
     </div>
   );
 }
