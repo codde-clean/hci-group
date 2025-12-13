@@ -1,5 +1,5 @@
 import { Stethoscope } from "lucide-react";
-export default function Home() {
+export default function Appointments() {
   return (
     <main className="bg-grey-900 my-20">
       <section className="max-w-6xl mx-auto p-10 flex items-center justify-between">
